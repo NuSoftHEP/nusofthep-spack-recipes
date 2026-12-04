@@ -17,6 +17,7 @@ class Nug4(CMakePackage, FnalGithubPackage):
     license("Apache-2.0")
     version_patterns = ["v1_15_02", "1.16.03"]
 
+    version("1.20.01", sha256="ab406d83dbe3a17efd47cd6a8133d0a7f05e61af96c512d467aa327fcdaf093d")
     version("1.20.00", sha256="8fbd8406872b9e7b418f0d0faa2af6c522f178ce830a1560e0077edb2efc43ca")
     version("1.19.02", sha256="b952d7c3ce3d1c0672c9f3317f80a77fe59c35a13ec20f29f136c71f94b91e3a")
     version("1.19.01", sha256="1855630ae8959de0d37c3177d3eed14fc44216af34ea8e14732acf91762537df")
