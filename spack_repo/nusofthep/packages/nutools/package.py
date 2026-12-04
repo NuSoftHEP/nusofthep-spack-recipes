@@ -17,6 +17,7 @@ class Nutools(CMakePackage, FnalGithubPackage):
     license("Apache-2.0")
     version_patterns = ["v3_15_04", "3.16.03"]
 
+    version("3.24.01", sha256="0d5a7f1bc080b8fad2c3b7956a5feeca62826d6783b42a3f2bd029c36deae9b4")
     version("3.24.00", sha256="4dadfb00d5d61ca281a21b2f3d188f5c3770a1b9d5f55c550675fc8beff7576b")
     version("3.23.00", sha256="de6948a297942b451db746483fd75d94627051a2937b9887d322815fb0e6f8aa")
     version("3.22.02", sha256="ad86a434a538dc6adcbd0a79b7fa2e2f226f705d09937d9e5c92f252e451c141")

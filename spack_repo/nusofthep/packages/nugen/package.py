@@ -18,6 +18,7 @@ class Nugen(CMakePackage, FnalGithubPackage):
     license("Apache-2.0")
     version_patterns = ["v1_19_06", "1.20.03"]
 
+    version("1.25.01", sha256="4551ece73e9098f4887331102118a1502d22938b50e944b10d29571703d0ff20")
     version("1.25.00", sha256="46f46808ad0cc2a370324ee8c3b801e3368b664911b5f8cda58d787ef87531fe")
     version("1.24.02", sha256="0d60722c8925d1e47c8d5b5385dbf70ce19f5b858f3fce91d24aecb45c61d435")
     version("1.24.01", sha256="f3de2897310b47ab44425c64f86842465a3ae11044d8bb296bc3e662fcbd5fba")

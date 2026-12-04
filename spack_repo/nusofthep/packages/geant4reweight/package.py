@@ -16,6 +16,8 @@ class Geant4reweight(CMakePackage, FnalGithubPackage):
     version_patterns = ["v01_20_00", "01.20.05"]
 
     version("develop", branch="develop")
+    version("01.24.02", sha256="1d2b0dc561408a11ae4a1fcd50704d22ce6a4435734c9f6a169c4b1af777e4ea")
+    version("01.24.01", sha256="a0e556325bb9e83d42802443ec338e94f8531fdba1beee863fc7c75a77be521f")
     version("01.24.00", sha256="23fa14c5246c02153c69f711b43ffa9d10eb75ad208bb7ecfc162277c7a3d248")
     version("01.23.02", sha256="464db519e27ae7d8b7d82ce4808dcdde883fe4278cb095fa5e61a9d48e28e262")
     version("01.23.01", sha256="a5eb94eab7ebf90b7f31ad485fafafa77a55b9719054c4c7417f9f7e9fb8ffbb")
