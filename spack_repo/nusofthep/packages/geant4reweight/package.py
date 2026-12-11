@@ -57,9 +57,8 @@ class Geant4reweight(CMakePackage, FnalGithubPackage):
     depends_on("fhicl-cpp")
     depends_on("geant4")
     depends_on("hep-hpc", when="@01.21.05:")
+    depends_on("hdf5", when="@01.21.05:")
     depends_on("root")
-    depends_on("hep-hpc", when="@01.24.01:")
-    depends_on("hdf5", when="@01.24.01:")
 
     @cmake_preset
     def cmake_args(self):
